@@ -1,0 +1,7 @@
+{
+  "name": "Copy of English Conversation Pal",
+  "description": "Improve your English speaking skills by having voice conversations with an AI language tutor. Practice pronunciation, vocabulary, and grammar in a friendly, no-pressure environment.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
